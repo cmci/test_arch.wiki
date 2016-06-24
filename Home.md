@@ -2,7 +2,7 @@
 
 ## FrapCalc
 
-<center>![image](imgs/FRAPCalc.jpg)</center>
+<center>![image](http://wiki.cmci.info/lib/exe/fetch.php?tok=924c2a&media=http%3A%2F%2Fcmci.embl.de%2Fdls%2FFRAPmanual_files%2Fimage069.jpg)</center>
 
 ### Description
 

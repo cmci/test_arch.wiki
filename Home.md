@@ -23,7 +23,10 @@ IgorPro Ver.5 or later.
 
 ### Installation
 
-Download the FRAPCalc package from the following site:   [](https://zenodo.org/record/46873)
+Download the FRAPCalc package from the following site:
+
+- [FrapCalc](https://zenodo.org/record/46873)
+
 Unpacakge the ZIP archive and place the file *K_FRAPcalcV9k.ipf* to somewhere you can access easily. Open the file in IgorPro and compile.
 
 ### Repository

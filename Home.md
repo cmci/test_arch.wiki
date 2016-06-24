@@ -2,5 +2,8 @@
 
 ## FrapCalc
 
-A tool for analyzing FRAP curves. [[Details|FRAPcalc]].
+Analyzes FRAP curves. [[Details|FRAPcalc]].
 
+## Spindle Microtubule Frap / Flip Analyzer
+
+Measurement of the intensity dynamics occurring within double-labeled microtubule spindle. [[Details|SpindleAnalysis]]

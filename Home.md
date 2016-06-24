@@ -2,5 +2,5 @@
 
 ## FrapCalc
 
-A tool for analyzing FRAP curves. [[More details|FRAPcalc]].
+A tool for analyzing FRAP curves. [[Details|FRAPcalc]].
 
